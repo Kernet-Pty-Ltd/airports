@@ -26,6 +26,18 @@ export const airportsData: AirportType[] = [
     "iata_code": "TOJ"
   },
   {
+    "name": "Sundsvall–Timrå Airport",
+    "city": "Sundsvall",
+    "country": "Swedan",
+    "iata_code": "SDL"
+  },
+  {
+    "name": "Stockholm Arlanda Airport",
+    "city": "Stockholm",
+    "country": "Swedan",
+    "iata_code": "ARN"
+  },
+  {
     "name": "Madrid-Cuatro Vientos",
     "city": "Madrid",
     "country": "Spain",
