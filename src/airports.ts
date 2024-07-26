@@ -3848,10 +3848,10 @@ export const airportsData: AirportType[] = [
     "iata_code": "ORF"
   },
   {
-    "name": "Guararapes Gilberto Freyre Intl",
-    "city": "Recife",
+    "name": "São Paulo-Guarulhos Intl",
+    "city": "Guarulhos",
     "country": "Brazil",
-    "iata_code": "REC"
+    "iata_code": "GRU"
   },
   {
     "name": "Christchurch Intl",
