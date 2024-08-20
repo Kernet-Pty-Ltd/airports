@@ -19,7 +19,12 @@ export const airportsData: AirportType[] = [
     "country": "Spain",
     "iata_code": "MAD"
   },
-
+  {
+    "name": "Amsterdam Airport Schiphol",
+    "city": "Haarlemmermeer",
+    "country": "Netherlands",
+    "iata_code": "AMS"
+  },
   {
     "name": "Munich International Airport",
     "city": "Munich",
