@@ -14,6 +14,18 @@ export const airportsData: AirportType[] = [
     "iata_code": "ORD"
   },
   {
+    "name": "Pamplona Airport ",
+    "city": "Pamplona",
+    "country": "Spain",
+    "iata_code": "PNA"
+  },
+  {
+    "name": "Izmir Adnan Menderes Airport",
+    "city": "Izmir",
+    "country": "Turkey",
+    "iata_code": "ADB"
+  },
+  {
     "name": "Adolfo Suárez Madrid–Barajas",
     "city": "Madrid",
     "country": "Spain",
@@ -60,6 +72,13 @@ export const airportsData: AirportType[] = [
     "city": "Madrid",
     "country": "Spain",
     "iata_code": "ECV"
+  },
+
+  {
+    "name": "King Phalo Airport",
+    "city": "East London",
+    "country": "South Africa",
+    "iata_code": "ELS"
   },
   {
     "name": "Kimberley Airport",
