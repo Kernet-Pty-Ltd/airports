@@ -8,10 +8,28 @@ export const airportsData: AirportType[] = [
     "iata_code": "ATL"
   },
   {
+    "name": "Porto Airport",
+    "city": "Porto",
+    "country": "Portugal",
+    "iata_code": "OPO"
+  },
+  {
+    "name": "Lyon–Saint Exupéry Airport",
+    "city": "Lyon",
+    "country": "France",
+    "iata_code": "LYS"
+  },
+  {
     "name": "Chicago Ohare Intl",
     "city": "Chicago",
     "country": "United States",
     "iata_code": "ORD"
+  },
+  {
+    "name": "Copenhagen Airport",
+    "city": "Air Greenland",
+    "country": "Denmark",
+    "iata_code": "CPH"
   },
   {
     "name": "Pamplona Airport ",
@@ -54,6 +72,30 @@ export const airportsData: AirportType[] = [
     "city": "Madrid",
     "country": "Spain",
     "iata_code": "TOJ"
+  },
+  {
+    "name": "Zurich Airport",
+    "city": "Zurich",
+    "country": "Switzerland",
+    "iata_code": "ZRH"
+  },
+  {
+    "name": "London Heathrow Airport",
+    "city": "London",
+    "country": "United Kingdom",
+    "iata_code": "LHR"
+  },
+  {
+    "name": "London Stansted Airport",
+    "city": "London",
+    "country": "United Kingdom",
+    "iata_code": "STN"
+  },
+  {
+    "name": "London City Airport",
+    "city": "London",
+    "country": "United Kingdom",
+    "iata_code": "LCY"
   },
   {
     "name": "Sundsvall–Timrå Airport",
